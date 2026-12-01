@@ -1,40 +1,65 @@
-# EstudaFácil
+EstudaFácil
 
-**Projeto:** EstudaFácil  
-**Disciplina:** Engenharia de Requisitos
+Projeto: EstudaFácil
+Disciplina: Engenharia de Requisitos
 
-## Integrantes do Grupo
+Sobre o Projeto
 
-- [Breno Cavalcante de Oliveira](mailto:breno.oliveira543@sempreceub.com) - 22608788
-- [Nathan de Andrade Silva](mailto:nathan.andrade@sempreceub.com) - 22603430
-- [Pedro Henrique Damasceno de Araújo](mailto:pedro.damasceno@sempreceub.com) - 22603251
-- [Eduardo Dias da Silva e Sá](mailto:eduardo.sa@sempreceub.com) - 22603730
-- [Rogerio Augusto Resende Cruvinel](mailto:rogerio.cruvinel@sempreceub.com) - 22603757
+O EstudaFácil é um projeto acadêmico desenvolvido na disciplina de Engenharia de Requisitos, com a proposta de criar uma plataforma de apoio aos estudantes da área de Tecnologia da Informação (TI), reunindo materiais de estudo, conteúdos teóricos e exercícios em um único ambiente.
 
+Integrantes do Grupo
 
-Slide:https://docs.google.com/presentation/d/1_FWQ74qrKGSEjB7LnHJ_7ZlRVwfwlsb7KgVDiTlqViw/edit
-| Integrante | Slides | Responsabilidades |
-| -------------------------------------- | ------ | -------------------------------------------------------------------------- |
-| **Pedro Henrique Damasceno de Araújo** | 1 e 2 | Introdução do projeto, apresentação dos objetivos e requisitos funcionais. |
-| **Nathan de Andrade Silva** | 3 | Requisitos não funcionais e método MoSCoW. |
-| **Eduardo Dias da Silva e Sá** | 4 e 5 | Design e interface do usuário, além da modelagem do sistema. |
-| **Breno Cavalcante de Oliveira** | 6 e 7 | Desenvolvimento do projeto e elaboração dos diagramas do sistema. |
-| **Rogério Augusto Resende Cruvinel** | 8 e 9 | Organização das tarefas com Kanban e considerações finais do projeto. |
+Integrante	Matrícula
+Breno Cavalcante de Oliveira	22608788
+Nathan de Andrade Silva	22603430
+Pedro Henrique Damasceno de Araújo	22603251
+Eduardo Dias da Silva e Sá	22603730
+Rogério Augusto Resende Cruvinel	22603757
 
+Apresentação do Projeto
 
-Artefatos que cada um auxiliou/fez.
+Acessar apresentação do EstudaFácil
 
-- Breno Cavalcante de Oliveira: https://github.com/Brenooliveira09/Engenharia-de-Requisitos-/blob/main/Unidade5/Diagrama_Classes.md e https://github.com/Brenooliveira09/Engenharia-de-Requisitos-/blob/main/Unidade5/Diagrama_CasodeUso.md
+Divisão da Apresentação
 
-  
-- Nathan de Andrade Silva: https://github.com/Brenooliveira09/Engenharia-de-Requisitos-/blob/main/Unidade5/Documentacao.md e https://github.com/Brenooliveira09/Engenharia-de-Requisitos-/blob/main/Unidade5/Atividade_UML.md
+Integrante	Slides	Responsabilidades
+Pedro Henrique Damasceno de Araújo	1 e 2	Introdução do projeto, apresentação dos objetivos e requisitos funcionais.
+Nathan de Andrade Silva	3	Requisitos não funcionais e método MoSCoW.
+Eduardo Dias da Silva e Sá	4 e 5	Design e interface do usuário, além da modelagem do sistema.
+Breno Cavalcante de Oliveira	6 e 7	Desenvolvimento do projeto e elaboração dos diagramas do sistema.
+Rogério Augusto Resende Cruvinel	8 e 9	Organização das tarefas com Kanban e considerações finais do projeto.
 
-  
-- Pedro Henrique Damasceno de Araújo:https://github.com/Brenooliveira09/Engenharia-de-Requisitos-/blob/main/Unidade5/Pitch.md e https://github.com/Brenooliveira09/Engenharia-de-Requisitos-/blob/main/Unidade5/Elicitacao_Requisito/EstudaFacil.md
+Artefatos Desenvolvidos
 
-  
-- Eduardo Dias da Silva e Sá: https://github.com/Brenooliveira09/Engenharia-de-Requisitos-/blob/main/Unidade5/leanCanva.md
+A seguir, estão os artefatos elaborados e as contribuições de cada integrante durante o desenvolvimento do projeto.
 
+Breno Cavalcante de Oliveira
 
+* Diagrama de Classes
+* Diagrama de Caso de Uso
 
-- Rogério Augusto Resende Cruvinel:https://github.com/Brenooliveira09/Engenharia-de-Requisitos-/blob/main/Unidade5/Scrum_e_kanban.md
+Nathan de Andrade Silva
+
+* Documentação
+* Atividade UML
+
+Pedro Henrique Damasceno de Araújo
+
+* Pitch do Projeto
+* Elicitação de Requisitos – EstudaFácil
+
+Eduardo Dias da Silva e Sá
+
+* Lean Canvas
+
+Rogério Augusto Resende Cruvinel
+
+* Scrum e Kanban
+
+⸻
+
+Organização e Colaboração
+
+O desenvolvimento do EstudaFácil contou com a colaboração de todos os integrantes, que contribuíram para a elaboração dos requisitos, documentação, modelagem, diagramas e organização do projeto.
+
+Cada integrante ficou responsável por atividades específicas, garantindo a divisão das tarefas e a participação coletiva na construção dos artefatos e na apresentação final.
